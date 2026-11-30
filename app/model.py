@@ -29,17 +29,17 @@ CITY_DESCRIPTIONS = {
     "Jakarta": (
         "Jakarta merupakan kota metropolitan dinamis yang memadukan wisata sejarah dan budaya di Monas, kemegahan "
         "Masjid Istiqlal, Masjid Agung Sunda Kelapa, dan Masjid Ramlie Musofa, cagar budaya Betawi Setu Babakan, Kota Tua, "
-        "kuliner malam Jalan Sabang, Hutan Kota GBK Senayan, danau asri Taman Ayodya Barito, Tebet Eco Park, konservasi Mangrove, Ancol, hingga TMII."
+        "kuliner malam Jalan Sabang, Restoran Sate Khas Senayan Menteng, Hutan Kota GBK Senayan, danau asri Taman Ayodya, Tebet Eco Park, hingga TMII."
     ),
     "Bandung": (
         "Bandung menyuguhkan pesona kemegahan arsitektur terapung Masjid Raya Al Jabbar, pertunjukan budaya Saung Angklung "
-        "Udjo, Museum Geologi, keindahan anggrek Orchid Forest Cikole, Kawah Putih Ciwidey, Floating Market, kuliner malam "
-        "Lengkong Kecil, rindangnya Taman Balai Kota, Alun-Alun & Masjid Raya Bandung, serta perbukitan Tebing Karaton."
+        "Udjo, Museum Geologi, kelezatan Restoran Sunda Raja Rasa Pasteur, keindahan anggrek Orchid Forest Cikole, Kawah Putih "
+        "Ciwidey, Floating Market, kuliner malam Lengkong Kecil, rindangnya Taman Balai Kota, serta Alun-Alun & Masjid Raya Bandung."
     ),
     "Yogyakarta": (
         "Yogyakarta adalah pusat kebudayaan dan sejarah Jawa yang memikat lewat kemegahan Keraton Ngayogyakarta "
-        "Hadiningrat, Masjid Gedhe Kauman, Taman Sari, sentra dakwah Masjid Jogokariyan, wahana Sindu Kusuma Edupark (SKE), "
-        "keaslian gudeg Wijilan, edukasi sains Taman Pintar, Museum Dirgantara Mandala, Gembira Loka Zoo, hingga Malioboro."
+        "Hadiningrat, sajian bangsawan Restoran Bale Raos Keraton, Masjid Gedhe Kauman, Taman Sari, sentra dakwah Masjid "
+        "Jogokariyan, wahana Sindu Kusuma Edupark (SKE), keaslian gudeg Wijilan, edukasi sains Taman Pintar, hingga Malioboro."
     ),
     "Surabaya": (
         "Surabaya menawarkan wisata sejarah kepahlawanan melalui Tugu Pahlawan dan Monumen Kapal Selam, keanggunan "
@@ -48,28 +48,28 @@ CITY_DESCRIPTIONS = {
     ),
     "Medan": (
         "Medan adalah kota multikultural yang kaya akan peninggalan bersejarah seperti Istana Maimun, Masjid Raya "
-        "Al-Mashun, Masjid Al-Osmani, kuliner malam Pagaruyung, Museum Perkebunan Indonesia, Museum Negeri Sumut, Danau Siombak, "
-        "wisata alam Avros Park Sungai Deli, Kampung Madras & Masjid Jamik, keasrian Taman Beringin & Taman Cadika Pramuka, satwa Rahmat Gallery, hingga Pos Bloc."
+        "Al-Mashun, kelezatan rendang legendaris Restoran Garuda Gajah Mada, Masjid Al-Osmani, kuliner malam Pagaruyung, "
+        "Museum Perkebunan, Museum Negeri Sumut, Danau Siombak, Avros Park, Taman Beringin, hingga sentra Pos Bloc."
     ),
     "Singapore": (
         "Singapore memukau sebagai destinasi kelas dunia dengan keajaiban futuristik Gardens by the Bay dan Jewel Changi, "
-        "cagar budaya Masjid Sultan Kampong Gelam, sentra kuliner Melayu Geylang Serai Market, panorama puncak Mount Faber "
-        "Peak & Cable Car, pesona alam Pulau Ubin, taman burung Bird Paradise Mandai, edukasi Science Centre, hingga Night Safari."
+        "cagar budaya Masjid Sultan Kampong Gelam, kuliner legendaris Singapore Zam Zam Restaurant (sejak 1908), sentra Melayu "
+        "Geylang Serai Market, panorama Mount Faber Peak, pesona alam Pulau Ubin, Bird Paradise Mandai, hingga Night Safari."
     ),
     "Kuala Lumpur": (
         "Kuala Lumpur menggabungkan kemegahan pencakar langit Menara KL dan KLCC Park dengan keindahan arsitektur islami "
-        "Masjid Negara, Masjid Wilayah Persekutuan, dan Masjid Jamek, keotentikan sajian Melayu Kampung Baru, kanopi Taman Eko Rimba "
-        "KL, kubah biru Planetarium Negara, sains Pusat Sains Negara, sejarah Muzium Negara & Dataran Merdeka, serta seni Central Market."
+        "Masjid Negara, Masjid Wilayah Persekutuan, dan Masjid Jamek, sajian Melayu otentik Restoran Rebung Chef Ismail, kuliner "
+        "Kampung Baru, kanopi Taman Eko Rimba KL, kubah biru Planetarium Negara, Pusat Sains Negara, hingga seni Central Market."
     ),
     "Penang": (
         "Penang adalah pulau warisan dunia UNESCO yang terkenal dengan seni mural George Town, panorama Penang Hill, "
-        "kemegahan Masjid Terapung Tanjung Bungah, taman pesisir Gurney Bay, konservasi penyu Pantai Kerachut Teluk Bahang, "
-        "taman sejarah Sia Boey Prangin, jajanan halal Padang Brown, rekreasi alam Taman Bandaraya, hingga benteng Muzium Perang Batu Maung."
+        "kemegahan Masjid Terapung Tanjung Bungah, nasi kandar tertua Restoran Hameediyah 1907, taman pesisir Gurney Bay, "
+        "konservasi penyu Pantai Kerachut, taman sejarah Sia Boey Prangin, jajanan halal Padang Brown, hingga Padang Kota Lama."
     ),
     "Bangkok": (
         "Bangkok menghadirkan perpaduan spektakuler antara The Grand Palace, dek kaca megah King Power Mahanakhon SkyWalk, "
-        "edukasi antariksa Bangkok Planetarium, kuliner bersejarah Charoen Krung Soi 36 Haroon, Sanam Luang Royal Plaza, Museum Siam, "
-        "danau Benjakitti Forest Park, pasar terapung Khlong Lat Mayom, Safari World, sentra halal Asiatique, hingga Pratunam Halal Street."
+        "kelezatan briyani Restoran Yusup Pochana, edukasi antariksa Bangkok Planetarium, kuliner Charoen Krung Soi 36 Haroon, "
+        "Sanam Luang Royal Plaza, Museum Siam, danau Benjakitti Forest Park, pasar terapung Khlong Lat Mayom, hingga Safari World."
     ),
     "Manila": (
         "Manila menyajikan napak tilas sejarah di Fort Santiago & Rizal Shrine, kawasan Intramuros, kemegahan Golden Mosque "
@@ -78,8 +78,8 @@ CITY_DESCRIPTIONS = {
     ),
     "Seoul": (
         "Seoul menawarkan harmoni sempurna antara kemegahan istana Gyeongbokgung & Gwanghwamun Plaza, Changdeokgung, "
-        "Bukchon Hanok Village, keasrian Gyeongui Line Forest Park (Yeontral Park), panorama benteng Seoul City Wall Naksan Park, "
-        "jejeran resto halal Usadan-ro Itaewon, taman gantung Seoullo 7017, pusat komunitas muslim Seoul Central Mosque, hingga Myeongdong."
+        "Bukchon Hanok Village, kelezatan otentik Makan Halal Korean Restaurant Itaewon, keasrian Gyeongui Line Forest Park, "
+        "panorama benteng Seoul City Wall Naksan, resto halal Usadan-ro, taman gantung Seoullo 7017, hingga Myeongdong."
     ),
     "Bali": (
         "Bali adalah destinasi pulau tropis kelas dunia yang tersohor dengan keindahan Danau Beratan & Masjid Al-Hidayah "
@@ -87,9 +87,9 @@ CITY_DESCRIPTIONS = {
         "Penglipuran, kaldera Kintamani, serta pesona pantai ramah keluarga di Pantai Mengiat Nusa Dua, Padang Padang, Jimbaran, dan Sanur."
     ),
     "Tokyo": (
-        "Tokyo menyuguhkan perpaduan menakjubkan antara keasrian taman Shinjuku Gyoen, Ueno Park, pesona sakura Meguro River "
-        "Promenade Nakameguro, lanskap danau Kiyosumi Gardens, taman klasik Rikugien Gardens, ramen halal Asakusa, air terjun "
-        "Shinjuku Central Park, pesisir Kasai Rinkai Park, kemegahan Tokyo Camii, inovasi Miraikan, hingga futuristik Tokyo Skytree."
+        "Tokyo menyuguhkan perpaduan menakjubkan antara keasrian taman Shinjuku Gyoen, Ueno Park, kelezatan kuah paitan Halal "
+        "Ramen Honolu Asakusa, pesona sakura Meguro River Promenade, lanskap danau Kiyosumi Gardens, taman klasik Rikugien Gardens, "
+        "air terjun Shinjuku Central Park, pesisir Kasai Rinkai Park, kemegahan Tokyo Camii, hingga futuristik Tokyo Skytree."
     ),
     "Kyoto": (
         "Kyoto merupakan jantung kebudayaan dan warisan sejarah Jepang yang kaya akan istana kuno Kyoto Imperial Palace "
