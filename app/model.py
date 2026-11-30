@@ -29,7 +29,7 @@ CITY_DESCRIPTIONS = {
     "Jakarta": (
         "Jakarta merupakan kota metropolitan dinamis yang memadukan wisata sejarah dan budaya di Monas, kemegahan "
         "Masjid Istiqlal, Masjid Agung Sunda Kelapa, dan Masjid Ramlie Musofa, cagar budaya Betawi Setu Babakan, Kota Tua, "
-        "kuliner malam Jalan Sabang, Restoran Sate Khas Senayan Menteng, Hutan Kota GBK Senayan, danau asri Taman Ayodya, Tebet Eco Park, hingga TMII."
+        "kuliner malam Jalan Sabang, kelezatan Restoran Natrabu Minang & Garuda Padang, Hutan Kota GBK Senayan, danau asri Taman Ayodya, Tebet Eco Park, hingga TMII."
     ),
     "Bandung": (
         "Bandung menyuguhkan pesona kemegahan arsitektur terapung Masjid Raya Al Jabbar, pertunjukan budaya Saung Angklung "
@@ -156,6 +156,8 @@ def get_destination_image(data_or_row: dict) -> str:
         return "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=800&auto=format&fit=crop&q=80"
     if any(k in text for k in ["tebing", "hutan", "forest", "botanic", "garden", "park", "taman", "kawah", "flower dome"]):
         return "https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&auto=format&fit=crop&q=80"
+    if any(k in text for k in ["restoran", "restaurant", "kuliner", "sate", "gudeg", "warung", "cafe", "bistro", "dining", "nasi", "ayam", "kebab", "ramen", "bakso", "catering"]):
+        return "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
     if any(k in text for k in ["museum", "monumen", "monument", "statue", "arca", "mansion", "benteng", "fort", "kapal selam"]):
         return "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=800&auto=format&fit=crop&q=80"
     return CITY_IMAGES.get(data_or_row.get("city"), "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop&q=80")
