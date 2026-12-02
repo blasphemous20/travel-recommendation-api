@@ -87,8 +87,8 @@ CITY_DESCRIPTIONS = {
         "Penglipuran, kaldera Kintamani, serta pesona pantai ramah keluarga di Pantai Mengiat Nusa Dua, Padang Padang, Jimbaran, dan Sanur."
     ),
     "Tokyo": (
-        "Tokyo menyuguhkan perpaduan menakjubkan antara keasrian taman Shinjuku Gyoen, Ueno Park, kelezatan kuah paitan Halal "
-        "Ramen Honolu Asakusa, pesona sakura Meguro River Promenade, lanskap danau Kiyosumi Gardens, taman klasik Rikugien Gardens, "
+        "Tokyo menyuguhkan perpaduan menakjubkan antara keasrian taman Shinjuku Gyoen, Ueno Park, kelezatan Gyumon Halal "
+        "Ramen Asakusa, pesona sakura Meguro Riverside Park, lanskap danau Kiyosumi Gardens, taman klasik Rikugi Garden, "
         "air terjun Shinjuku Central Park, pesisir Kasai Rinkai Park, kemegahan Tokyo Camii, hingga futuristik Tokyo Skytree."
     ),
     "Kyoto": (
