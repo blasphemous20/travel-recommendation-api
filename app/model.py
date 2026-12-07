@@ -136,7 +136,7 @@ def get_destination_image(data_or_row: dict) -> str:
 
     if any(k in text for k in ["aquarium", "ocean park", "sea life", "water"]):
         return "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&auto=format&fit=crop&q=80"
-    if any(k in text for k in ["taman mini", "ancol", "lotte world", "dino", "theme park", "amusement"]):
+    if any(k in text for k in ["taman mini", "ancol", "lotte world", "dino", "theme park", "theme_park", "amusement"]):
         return "https://images.unsplash.com/photo-1513889961551-628c1e5e2ee9?w=800&auto=format&fit=crop&q=80"
     if any(k in text for k in ["bird", "zoo", "safari", "wildlife", "butterfly"]):
         return "https://images.unsplash.com/photo-1555169062-013468b47731?w=800&auto=format&fit=crop&q=80"
