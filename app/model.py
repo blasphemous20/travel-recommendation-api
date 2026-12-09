@@ -134,6 +134,8 @@ def get_destination_image(data_or_row: dict) -> str:
     types = str(data_or_row.get("types", "")).lower()
     text = name + " " + types
 
+    if any(k in text for k in ["hotel", "resort", "accommodation", "suites", "syariah", "homestay"]):
+        return "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&auto=format&fit=crop&q=80"
     if any(k in text for k in ["aquarium", "ocean park", "sea life", "water"]):
         return "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&auto=format&fit=crop&q=80"
     if any(k in text for k in ["taman mini", "ancol", "lotte world", "dino", "theme park", "theme_park", "amusement"]):
